@@ -2,8 +2,8 @@
 
 namespace SocialiteProviders\OIDC;
 
-use InvalidArgumentException;
+use Laravel\Socialite\Two\InvalidStateException as Exception;
 
-class InvalidStateException extends InvalidArgumentException
+class InvalidStateException extends Exception
 {
 }
